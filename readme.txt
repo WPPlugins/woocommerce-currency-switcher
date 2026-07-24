@@ -1,11 +1,11 @@
 === FOX - Currency Switcher Professional for WooCommerce ===
 Contributors: RealMag777
-Donate link: https://pluginus.net/affiliate/woocommerce-currency-switcher
+Donate link: https://currency-switcher.com/downloads
 Tags: woocommerce, currency, switcher, currency switcher, converter
 Requires at least: 4.9.0
 Tested up to: 7.0
 Requires PHP: 7.4
-Stable tag: 1.4.8
+Stable tag: 1.4.9
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -144,7 +144,7 @@ Also the plugin has ajaxed shortcode/widget of [currency converter](https://demo
 * Unlimited count of currencies (in the free version 2 currencies available)
 
 
-**Get Premium version of the plugin**: [on Codecanyon](https://pluginus.net/affiliate/woocommerce-currency-switcher)
+**Get Premium version of the plugin**: [on the plugin site](https://currency-switcher.com/downloads)
 
 
 ### Make your site more profitable with next powerful scripts:
@@ -194,6 +194,9 @@ R: You can report security bugs through the Patchstack Vulnerability Disclosure 
 
 
 == Changelog ==
+
+= 1.4.9 - 12 June, 2026 =
+* 1 security issue fixed thanks to Nguyen Ba Khanh and Patchstack
 
 = 1.4.8 =
 * [https://pluginus.net/support/topic/unable-to-refund-order-invalid-refund-amount](fix about orders refund)
@@ -527,5 +530,5 @@ This program is distributed in the hope that it will be useful, but WITHOUT ANY 
 
 
 == Upgrade Notice ==
-[Look here for ADVANCED version of the plugin](https://pluginus.net/affiliate/woocommerce-currency-switcher)
+[Look here for ADVANCED version of the plugin](https://currency-switcher.com/downloads)
 
